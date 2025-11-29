@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?><?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Helmet</string>
+    <string name="tagline">Ride Safe, Stay Connected</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Accident Detection</string>
+    <string name="onboarding_desc_1">Advanced sensors detect accidents instantly using gyroscope and accelerometer data</string>
+    <string name="onboarding_title_2">GPS Tracking &amp; Alerts</string>
+    <string name="onboarding_desc_2">Real-time location tracking with automatic emergency alerts via SMS or internet</string>
+    <string name="onboarding_title_3">Smart Investment</string>
+    <string name="onboarding_desc_3">A small upgrade for massive safety benefits. Your life is worth it.</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Dashboard</string>
+    <string name="helmet_status">Helmet Status</string>
+    <string name="battery_status">Battery</string>
+    <string name="gps_status">GPS</string>
+    <string name="gsm_status">GSM</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="gps_locked">Locked</string>
+    <string name="gps_searching">Searching</string>
+    <string name="online_mode">Online Mode</string>
+    <string name="offline_mode">Offline Mode</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_live_ride">Live Ride</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_info">Info</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Live Ride -->
+    <string name="live_ride_title">Live Ride View</string>
+    <string name="accident_detection_active">Accident Detection ACTIVE</string>
+    <string name="current_speed">Speed</string>
+    <string name="helmet_orientation">Orientation</string>
+    <string name="trigger_test_accident">Trigger Test Accident</string>
+
+    <!-- Contacts -->
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="contact_name">Name</string>
+    <string name="contact_phone">Phone Number</string>
+    <string name="contact_relationship">Relationship</string>
+    <string name="primary_contact">Primary Contact</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_contacts">No emergency contacts added yet</string>
+
+    <!-- Accident Logs -->
+    <string name="accident_logs">Accident Logs</string>
+    <string name="log_details">Log Details</string>
+    <string name="no_logs">No accident logs recorded</string>
+    <string name="alert_sent">Alert Sent</string>
+    <string name="alert_failed">Alert Failed</string>
+    <string name="simulated">Simulated</string>
+
+    <!-- Helmet Info -->
+    <string name="helmet_info">Helmet Info</string>
+    <string name="tab_hardware">Hardware</string>
+    <string name="tab_features">Features</string>
+    <string name="tab_pricing">Pricing</string>
+    <string name="tab_funding">Why Fund?</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="test_mode">Test Mode</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="auto_export_logs">Auto Export Logs</string>
+    <string name="export_logs">Export Logs</string>
+
+    <!-- Common -->
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+</resources>
+<resources>
+    <string name="app_name">Smart Helmet</string>
+    <string name="tagline">Ride Safe, Stay Connected</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Accident Detection</string>
+    <string name="onboarding_desc_1">Advanced sensors detect accidents instantly using gyroscope and accelerometer data</string>
+    <string name="onboarding_title_2">GPS Tracking &amp; Alerts</string>
+    <string name="onboarding_desc_2">Real-time location tracking with automatic emergency alerts via SMS or internet</string>
+    <string name="onboarding_title_3">Smart Investment</string>
+    <string name="onboarding_desc_3">A small upgrade for massive safety benefits. Your life is worth it.</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Dashboard</string>
+    <string name="helmet_status">Helmet Status</string>
+    <string name="battery_status">Battery</string>
+    <string name="gps_status">GPS</string>
+    <string name="gsm_status">GSM</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="gps_locked">Locked</string>
+    <string name="gps_searching">Searching</string>
+    <string name="online_mode">Online Mode</string>
+    <string name="offline_mode">Offline Mode</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_live_ride">Live Ride</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_info">Info</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Live Ride -->
+    <string name="live_ride_title">Live Ride View</string>
+    <string name="accident_detection_active">Accident Detection ACTIVE</string>
+    <string name="current_speed">Speed</string>
+    <string name="helmet_orientation">Orientation</string>
+    <string name="trigger_test_accident">Trigger Test Accident</string>
+    
+    <!-- Contacts -->
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="contact_name">Name</string>
+    <string name="contact_phone">Phone Number</string>
+    <string name="contact_relationship">Relationship</string>
+    <string name="primary_contact">Primary Contact</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_contacts">No emergency contacts added yet</string>
+    
+    <!-- Accident Logs -->
+    <string name="accident_logs">Accident Logs</string>
+    <string name="log_details">Log Details</string>
+    <string name="no_logs">No accident logs recorded</string>
+    <string name="alert_sent">Alert Sent</string>
+    <string name="alert_failed">Alert Failed</string>
+    <string name="simulated">Simulated</string>
+    
+    <!-- Helmet Info -->
+    <string name="helmet_info">Helmet Info</string>
+    <string name="tab_hardware">Hardware</string>
+    <string name="tab_features">Features</string>
+    <string name="tab_pricing">Pricing</string>
+    <string name="tab_funding">Why Fund?</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="test_mode">Test Mode</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="auto_export_logs">Auto Export Logs</string>
+    <string name="export_logs">Export Logs</string>
+    
+    <!-- Common -->
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>

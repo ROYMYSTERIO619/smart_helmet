@@ -1,0 +1,4 @@
+# Add your Google Maps API key here
+# Get your key from: https://console.cloud.google.com/
+# Enable "Maps SDK for Android" for your project
+MAPS_API_KEY=YOUR_API_KEY_HERE
